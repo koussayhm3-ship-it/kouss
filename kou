@@ -1,0 +1,14 @@
+from openai import OpenAI
+client = OpenAI()
+user_prompt = input("prompt: ")
+system_prompt="
+
+response = client.response.create(
+       input=user_prompt,
+       instuctions=system_prompt,
+       model="gpt-5"
+)
+
+print(response.output_text)
+
+       
